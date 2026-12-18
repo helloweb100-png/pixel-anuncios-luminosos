@@ -167,8 +167,16 @@ h3 { font-size: clamp(1.15rem, 2.2vw, 1.6rem); line-height: 1.15; font-weight: 7
 .ready .neon { animation: neonOn 1.1s steps(1) .9s 1 both, neonFlick 7s steps(1) infinite 3s; }
 @keyframes neonOn { 0% { opacity: .2; } 12% { opacity: 1; } 22% { opacity: .15; } 34% { opacity: 1; } 46% { opacity: .3; } 100% { opacity: 1; } }
 @keyframes neonFlick { 0%, 93%, 100% { opacity: 1; } 94% { opacity: .92; } 95% { opacity: 1; } 96% { opacity: .92; } 97% { opacity: 1; } }
+.hero-lead { margin: -6px 0 16px; padding: 2px 0 2px 16px; max-width: 30ch; font-family: var(--f-d); font-weight: 700; font-size: clamp(1.05rem, 3.8vw, 1.5rem); line-height: 1.25; letter-spacing: -.01em; border-left: 4px solid; border-image: linear-gradient(180deg, var(--c), var(--m), var(--y)) 1; }
+.hero-lead strong { font-weight: 800; color: var(--c); text-shadow: 0 0 18px rgba(25,198,245,.45); }
+.hero-lead .hl { color: var(--y); text-shadow: 0 0 20px rgba(255,214,10,.4); }
 .hero-sub { max-width: 52ch; font-size: clamp(16px, 2.4vw, 19px); color: #D9D7E2; }
 .hero-cta { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 28px; }
+.hero-trust { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.hero-trust li { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px 8px 10px; border: 1px solid rgba(255,255,255,.18); border-radius: 999px; background: rgba(8,8,12,.55); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); font-size: 13px; line-height: 1.25; color: #D9D7E2; }
+.hero-trust svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--y); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.hero-trust li:nth-child(2) svg { stroke: var(--m); } .hero-trust li:nth-child(3) svg { stroke: var(--c); }
+.hero-trust b { color: var(--tx); font-weight: 800; }
 .micro { color: var(--mute); margin-top: 22px; font-size: 11px; }
 .hv { position: relative; perspective: 1200px; width: 100%; max-width: 440px; margin-inline: auto; padding: 10px 0 40px; }
 .hv-halo { position: absolute; inset: 8% 0 12%; background: radial-gradient(closest-side, rgba(255,45,149,.55), transparent 70%); filter: blur(30px); animation: halo 4s ease-in-out infinite; }
@@ -332,6 +340,9 @@ h3 { font-size: clamp(1.15rem, 2.2vw, 1.6rem); line-height: 1.15; font-weight: 7
 .t-069 { grid-column: span 2; grid-row: span 2; } .t-050 { grid-row: span 3; } .t-006 { grid-row: span 3; }
 .t-054 { grid-column: span 2; } .t-023 { grid-column: span 2; grid-row: span 2; } .t-038 { grid-row: span 2; }
 .t-068 { grid-row: span 2; } .t-066 { grid-column: span 2; } .t-044 { grid-column: span 2; }
+.t-cardia, .t-polleria, .t-tortas, .t-eterna, .t-longhang, .t-cya, .t-att, .t-adelita, .t-bubu, .t-microperf, .t-congeladores { grid-column: span 2; grid-row: span 2; }
+.t-banderillas, .t-acueducto, .t-toldo-verde, .t-tesalia { grid-row: span 2; }
+.t-maxi, .t-ramen { grid-column: span 2; }
 @media (min-width: 1024px) { .bento { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 180px; } }
 .lb { position: fixed; inset: 0; width: 100%; max-width: none; height: 100%; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(8,8,12,.96); color: var(--tx); }
 .lb[open] { display: grid; place-items: center; animation: lbIn .4s var(--ease); }
@@ -366,6 +377,9 @@ h3 { font-size: clamp(1.15rem, 2.2vw, 1.6rem); line-height: 1.15; font-weight: 7
 .print-copy > p { font-size: clamp(16px, 2vw, 19px); max-width: 52ch; font-weight: 500; }
 .pchips { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 30px; }
 .pchips li { background: #0B0B10; color: #F5F3EE; padding: 7px 12px; border-radius: 999px; font-size: 11px; }
+.print-promo { margin: 0 0 30px; max-width: 360px; border: 3px solid #0B0B10; border-radius: 16px; overflow: hidden; background: #0B0B10; box-shadow: 0 24px 50px -22px rgba(0,0,0,.55); }
+.print-promo img { width: 100%; height: auto; }
+.print-promo figcaption { padding: 8px 12px; color: #F5F3EE; font-size: 10px; text-align: center; }
 .print-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
 @media (min-width: 1024px) { .print-grid { grid-template-columns: 5fr 7fr; gap: 6vw; } }
 
