@@ -5,7 +5,7 @@
 'use strict';
 
 /* ---------- ÚNICA constante del número de WhatsApp ---------- */
-const WHATSAPP_NUMBER = "524461196727";
+const WHATSAPP_NUMBER = "524623606629";
 
 const root = document.documentElement;
 const $ = (s, c = document) => c.querySelector(s);
